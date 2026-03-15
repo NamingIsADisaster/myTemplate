@@ -38,5 +38,14 @@
     <ClInclude Include="Sort\quickSort.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="data_structure\list.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\listnode.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\vector.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
