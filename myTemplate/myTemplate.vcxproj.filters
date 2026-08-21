@@ -24,7 +24,7 @@
     <ClCompile Include="Sort\quickSort_FIN.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Search\binSearch.cpp">
+    <ClCompile Include="Search\binSearch_FIN.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
@@ -38,14 +38,20 @@
     <ClInclude Include="Sort\quickSort.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="data_structure\list.h">
+    <ClInclude Include="data_structure\listnode_FIN.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="data_structure\listnode.h">
+    <ClInclude Include="data_structure\myVector_FIN.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="data_structure\vector.h">
+    <ClInclude Include="data_structure\myStack_FIN.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="data_structure\myListNode.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cpp.hint" />
   </ItemGroup>
 </Project>

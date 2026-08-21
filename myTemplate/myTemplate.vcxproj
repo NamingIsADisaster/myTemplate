@@ -128,17 +128,21 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="Search\binSearch.cpp" />
+    <ClCompile Include="Search\binSearch_FIN.cpp" />
     <ClCompile Include="Sort\mergeSort_FIN.cpp" />
     <ClCompile Include="Sort\quickSort_FIN.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="data_structure\list.h" />
-    <ClInclude Include="data_structure\listnode.h" />
-    <ClInclude Include="data_structure\vector.h" />
+    <ClInclude Include="data_structure\listnode_FIN.h" />
+    <ClInclude Include="data_structure\myListNode.h" />
+    <ClInclude Include="data_structure\myStack_FIN.h" />
+    <ClInclude Include="data_structure\myVector_FIN.h" />
     <ClInclude Include="Search\binSearch.h" />
     <ClInclude Include="Sort\mergeSort.h" />
     <ClInclude Include="Sort\quickSort.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cpp.hint" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
